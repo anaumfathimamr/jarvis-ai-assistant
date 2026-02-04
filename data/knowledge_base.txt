@@ -1,0 +1,13 @@
+Risk management is the process of identifying, assessing, and mitigating threats to an organization.
+
+Compliance ensures adherence to laws, regulations, and internal policies.
+
+Corporate governance defines how organizations are directed and controlled.
+
+Boards of directors oversee governance, compliance, and enterprise risk.
+
+Internal audits evaluate operational effectiveness and regulatory adherence.
+
+Data privacy regulations such as GDPR protect personal and organizational data.
+
+Risk assessments help organizations anticipate financial and operational losses.
